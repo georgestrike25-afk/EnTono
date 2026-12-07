@@ -46,7 +46,7 @@ python3 branding/generar_marca.py --png   # regenerar marca (requiere fonttools,
 - Modo cromático: respeta A4 e ignora la transposición.
 - Firma: si no hay secretos `AFINADOR_KEYSTORE_*`, cada build genera una clave efímera. Hay que desinstalar para actualizar.
 - Tema claro: el verde de textos es `#0A6B45` por contraste. Tema oscuro: `#00C853`. Fondo de marca: `#1E1E1E`.
-- Clavijero: izquierda E‑A‑D y derecha G‑B‑E de arriba abajo (pedido del usuario, como GuitarTuna; no como una guitarra real).
+- Clavijero: izquierda D‑A‑E y derecha G‑B‑E de arriba abajo (pedido del usuario, como GuitarTuna; no como una guitarra real).
 - Logotipo: Inter ExtraBold (OFL) convertida a trazados; no se incluye la fuente.
 
 ## Problemas conocidos / pendientes
