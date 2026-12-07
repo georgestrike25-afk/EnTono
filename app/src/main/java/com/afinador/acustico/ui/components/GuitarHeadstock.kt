@@ -78,16 +78,15 @@ private class HeadstockGeometry(val width: Float, val height: Float, sideReserve
 
     fun postY(row: Int) = top + headHeight * (ROW_START + ROW_STEP * row)
 
-    /** Clavija de cada cuerda: izquierda 6‑5‑4 de arriba abajo, derecha 1‑2‑3 (como en una guitarra real 3+3). */
+    /** Clavija de cada cuerda, de arriba abajo: izquierda 6‑5‑4 (E A D), derecha 3‑2‑1 (G B E). */
     fun post(index: Int): Offset {
         val left = index <= 2
-        val row = if (left) index else 5 - index
-        val y = postY(row)
+        val y = postY(row(index))
         val x = halfWidthAt(y) * 0.58f
         return Offset(if (left) cx - x else cx + x, y)
     }
 
-    fun row(index: Int): Int = if (index <= 2) index else 5 - index
+    fun row(index: Int): Int = if (index <= 2) index else index - 3
 
     fun keyEnd(index: Int): Offset {
         val p = post(index)
